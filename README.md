@@ -1,99 +1,83 @@
 <h1 align="center">Hi 👋, I'm Gustavo Santos</h1>
-<h3 align="center">Researcher | Web Developer | Open Source Contributor </h3>
-
----
-
-👨‍💻 **Name:** Gustavo Henrique Bruno dos Santos  
-📚 **Major:** Computer Engineering (5th semester) at UTFPR (Federal University of Technology - Paraná)  
-🎓 **GPA:** 0.9216 / 1.0  
-
-🚀 **Research Experience:**  
-- 🔬 Undergraduate Researcher at UTFPR — Urban Computing, Data Science & User Modeling  
-- 📄 Author of **4 peer-reviewed papers** (KDD, JISA, WebMedia, CoUrb)
-- 📄 Co-Author of **3 peer-reviewed papers** (ASONAM, JISA, CoUrb)  
-- 🏆 Awards:  
-  - 🥇 1st Place at WebMedia 2024  
-  - 🥉 3rd Place at CoUrb 2024  
-
-🌐 **Professional Experience:**  
-- 🛒 Worked at a Canadian e-commerce company at 14.  
-- ⚙️ Developed Python programs for data extraction from Amazon, automation, and report generation.  
-- 💼 Worked in a UK startup designing database structures and implementing features for a circular economy platform (used clothes marketplace).  
-
-🌟 **Open Source Contributions:**  
-- 💻 Over **30 contributions** across major projects.  
-- 🔧 Areas: Quality control, documentation, accessibility, and language translations.  
-- 🎃 Hacktoberfest 2022 Winner.  
-
-🏆 **Competition Highlights:**  
-- 🚀 3rd Place at NASA Space Apps Challenge 2023  
-- 🏅 4th Place at UTF.c Competitive Programming 2024  
-
-💡 **Passionate About:**  
-- 🏙 Urban Computing  
-- 📊 Data Science  
-- 🔗 Open Source  
-- 💥 Solving real-world problems with code  
-
----
 
 <p align="center">
- <a href="https://wakatime.com/@7c6c344e-602b-411d-b3e5-d76f87ecb2f4"><img src="https://wakatime.com/badge/user/7c6c344e-602b-411d-b3e5-d76f87ecb2f4.svg" alt="Total time coded since Apr 10 2020" /></a>
-</p>
-
----
-
-<h1 align="center">📊 GitHub Stats</h1>
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=gefgu&theme=discord&row=2&column=4"/>
-  </a>
+  Urban computing researcher and Computer Engineering student at UTFPR, Brazil.<br/>
+  I work on human mobility, explainable recommendation and LLM-based urban simulation.
 </p>
 
 <p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=gefgu&show_icons=true&count_private=true&include_all_commits=true&theme=algolia"/>
-  </a>
+  <a href="https://gustavohsantos.com">Website</a> ·
+  <a href="https://gustavohsantos.com/cv.pdf">CV</a> ·
+  <a href="https://scholar.google.com/citations?user=Di8YT_UAAAAJ">Google Scholar</a> ·
+  <a href="https://www.linkedin.com/in/gustavobruno-developer/">LinkedIn</a>
 </p>
+
+## 🛠️ Projects
+
+- **[Fastkit-Mobility](https://github.com/gefgu/fastmob)**: Rust-accelerated Python library for mobility analysis, 45K downloads ([docs](https://gefgu.github.io/fastmob/), [PyPI](https://pypi.org/project/fastmob/))
+- **[En-AgentSociety](https://github.com/gefgu/en-agentsociety)**: observable LLM-based urban simulator ([site](https://gefgu.github.io/en-agentsociety/))
+- **[CityBehavEx](https://github.com/gefgu/citybehavex)**: LLM-assisted urban behavior simulation, EACL demo submission under review ([video](https://youtu.be/DDMUcI2gEt0))
+- **[H3-Cities](https://h3-cities.vercel.app)**: multi-resolution hexagonal grids for any city ([code](https://github.com/gefgu/h3-cities-react))
+- **[CityHood](https://cityhood.vercel.app)**: explainable recommender for cities and neighborhoods ([code](https://github.com/gefgu/cities-to-streets-demo-asonam25))
+
+## 🔬 Research
+
+Research intern at Inria Saclay, TRiBE team (Dec 2025 – Mar 2026). Co-author of 15 publications ([all papers](https://gustavohsantos.com/papers/)), including:
+
+- [When Plausible Is Not Realistic: Evaluating Human Mobility in LLM-Based Urban Simulation](https://arxiv.org/abs/2606.13835), ACM SIGSPATIAL 2026
+- [Do LLM Agents Reproduce Human Mobility Laws?](https://inria.hal.science/hal-05761809), NetMob 2026
+- [Fastkit-Mobility: A High-Performance, DataFrame-Agnostic Library for Mobility Analysis](https://inria.hal.science/hal-05755990), NetMob 2026
+- [Where Next? A Behavioral and Explainable Framework for City and Neighborhood Recommendation](https://sol.sbc.org.br/index.php/webmedia/article/view/37994), WebMedia 2025
+
+## 🏆 Awards
+
+- Paraná Science and Technology Prize, 2025
+- 1st place, undergraduate research contest, WebMedia 2024
+- 3rd best paper, CoUrb 2024
+- Student travel awards: KDD 2025 and SIGSPATIAL 2026
+
+Also: Hacktoberfest 2022 winner, 3rd place at NASA Space Apps 2023, 4th place at UTF.c Competitive Programming 2024.
+
+## 🌟 Open Source
+
+My projects:
+
+<p>
+  <a href="https://github.com/gefgu/fastmob"><img src="fastmob-dark.svg" height="56" alt="fastmob" title="fastmob"/></a>&nbsp;
+  <a href="https://github.com/gefgu/en-agentsociety"><img src="https://raw.githubusercontent.com/gefgu/en-agentsociety/main/frontend/public/logo.png" height="40" alt="En-AgentSociety" title="En-AgentSociety"/></a>&nbsp;
+  <a href="https://github.com/gefgu/citybehavex"><img src="https://raw.githubusercontent.com/gefgu/citybehavex/main/web/frontend/public/favicon.png" height="40" alt="CityBehavEx" title="CityBehavEx"/></a>&nbsp;
+  <a href="https://h3-cities.vercel.app"><img src="https://raw.githubusercontent.com/gefgu/h3-cities-react/main/public/h3_icon.png" height="40" alt="H3-Cities" title="H3-Cities"/></a>&nbsp;
+  <a href="https://cityhood.vercel.app"><img src="https://raw.githubusercontent.com/gefgu/cities-to-streets-demo-asonam25/main/logo.svg" height="40" alt="CityHood" title="CityHood"/></a>&nbsp;
+</p>
+
+Over 30 contributions to other projects, in quality control, documentation, accessibility and translation.
+
+<p>
+  <a href="https://github.com/patternfly/patternfly-react/pulls?q=is%3Apr+author%3Agefgu+is%3Aclosed"><img src="https://github.com/patternfly.png?size=64" width="32" height="32" alt="PatternFly" title="PatternFly"/></a>
+  <a href="https://github.com/grafana/grafana/pulls?q=is%3Apr+is%3Aclosed+author%3Agefgu"><img src="https://github.com/grafana.png?size=64" width="32" height="32" alt="Grafana" title="Grafana"/></a>
+  <a href="https://github.com/TheAlgorithms/TypeScript/pulls?q=is%3Apr+is%3Aclosed+author%3Agefgu"><img src="https://github.com/TheAlgorithms.png?size=64" width="32" height="32" alt="TheAlgorithms" title="TheAlgorithms"/></a>
+  <a href="https://github.com/matrix-org/matrix-react-sdk/pulls?q=is%3Apr+author%3Agefgu+is%3Aclosed+review%3Aapproved"><img src="https://github.com/matrix-org.png?size=64" width="32" height="32" alt="Matrix" title="Matrix"/></a>
+  <a href="https://github.com/medusajs/medusa/pulls?q=is%3Apr+author%3Agefgu+review%3Aapproved+is%3Aclosed"><img src="https://github.com/medusajs.png?size=64" width="32" height="32" alt="Medusa" title="Medusa"/></a>
+  <a href="https://github.com/supabase/supabase/issues?q=author%3Agefgu+is%3Aclosed"><img src="https://github.com/supabase.png?size=64" width="32" height="32" alt="Supabase" title="Supabase"/></a>
+  <a href="https://github.com/TheOdinProject/curriculum/pulls?q=author%3Agefgu"><img src="https://github.com/TheOdinProject.png?size=64" width="32" height="32" alt="The Odin Project" title="The Odin Project"/></a>
+</p>
+
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=gefgu&theme=dark&hide_border=true"/>
+  <a href="https://wakatime.com/@7c6c344e-602b-411d-b3e5-d76f87ecb2f4"><img height="20" src="https://wakatime.com/badge/user/7c6c344e-602b-411d-b3e5-d76f87ecb2f4.svg" alt="Total time coded since Apr 10 2020" /></a>
+  <a href="https://github.com/anuraghazra/github-readme-stats"><img height="120" src="https://github-readme-stats.vercel.app/api?username=gefgu&show_icons=true&count_private=true&theme=algolia&hide=contribs" alt="GitHub stats"/></a>
+  <img height="120" src="https://streak-stats.demolab.com?user=gefgu&theme=dark&hide_border=true" alt="GitHub streak"/>
 </p>
 
----
+## 👥 Referrals
 
-<h1 align="center">💻 Communities I Contributed To</h1>
+> "Gustavo will deliver you a good solution in a very short time, which will be in adequacy with what you've asked for. He has systematically answered before everyone else to my tenders with a ready-to-use solution that best met my requirements. Fast, reliable, efficient."
+>
+> **Jean Brunel**, client, June 2020
 
-<p align="center">
-  <a href="https://github.com/patternfly/patternfly-react/pulls?q=is%3Apr+author%3Agefgu+is%3Aclosed">
-    <img src="https://user-images.githubusercontent.com/53129852/214557679-718c05ed-1c94-4622-ae5e-f1a14ff14e65.png" alt="PatternFly"/>
-  </a>
-  <a href="https://github.com/grafana/grafana/pulls?q=is%3Apr+is%3Aclosed+author%3Agefgu">
-    <img src="https://user-images.githubusercontent.com/53129852/214550859-7d52c04b-0a37-4871-a609-03dc13f2dd80.png" alt="Grafana"/>
-  </a>
-  <a href="https://github.com/TheAlgorithms/TypeScript/pulls?q=is%3Apr+is%3Aclosed+author%3Agefgu">
-    <img src="https://user-images.githubusercontent.com/53129852/214551466-6c5328fe-f09e-40f7-a8fa-76a12ae2f4a4.png" alt="TheAlgorithms"/>
-  </a>
-  <a href="https://github.com/matrix-org/matrix-react-sdk/pulls?q=is%3Apr+author%3Agefgu+is%3Aclosed+review%3Aapproved">
-    <img src="https://user-images.githubusercontent.com/53129852/214552407-506d0fff-5796-4cdc-99e2-563b93b70c58.png" alt="Matrix"/>
-  </a>
-  <a href="https://github.com/medusajs/medusa/pulls?q=is%3Apr+author%3Agefgu+review%3Aapproved+is%3Aclosed">
-    <img src="https://user-images.githubusercontent.com/53129852/214554442-c5e55f4e-4d7f-45d0-b7bd-56b64a2afb1a.png" alt="Medusa"/>
-  </a>
-  <a href="https://github.com/supabase/supabase/issues?q=author%3Agefgu+is%3Aclosed">
-    <img src="https://user-images.githubusercontent.com/53129852/214555337-c1e06464-7cb6-4c97-8ba8-4d02bca15f91.png" alt="Supabase"/>
-  </a>
-  <a href="https://github.com/TheOdinProject/curriculum/pulls?q=author%3Agefgu">
-    <img src="https://user-images.githubusercontent.com/53129852/214555689-28111633-2d59-42e0-bb70-f15962b9720d.png" alt="TheOdinProject"/>
-  </a>
-</p>
+> "Gustavo approaches a task or problem with curiosity, then delivers a systematic approach to his solution. Combined with his hard-working nature, effective English communication, and regular updates - I’ve had real confidence in receiving a thought-out, strong - tried-and-tested solution to the tasks. In short – Gustavo delivers what you need, when you need it, effectively."
+>
+> **Paul Young**, Director at Want Original LTD, client, October 2022
 
----
-
-<h1 align="center">👥 Referrals</h1>
-
-<p align="center">
-  <img src="https://github.com/gefgu/gefgu/assets/53129852/6631cf57-fd64-47bc-95f2-8abe649783e8" alt="Referral 1"/>
-  <img src="https://github.com/gefgu/gefgu/assets/53129852/d0c59dd4-4c9e-465f-a969-3158d0b21585" alt="Referral 2"/>
-</p>
+[See the recommendations on LinkedIn](https://www.linkedin.com/in/gustavobruno-developer/details/recommendations/)
